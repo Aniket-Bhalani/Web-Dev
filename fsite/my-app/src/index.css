@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* oswald-regular - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 400;
+  src: url('./fonts/oswald-v57-latin-regular.woff2') format('woff2'),
+       url('./fonts/oswald-v57-latin-regular.ttf') format('truetype');
+}
+/* oswald-500 - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 500;
+  src: url('./fonts/oswald-v57-latin-500.woff2') format('woff2'),
+       url('./fonts/oswald-v57-latin-500.ttf') format('truetype');
+}
+/* oswald-600 - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 600;
+  src: url('./fonts/oswald-v57-latin-600.woff2') format('woff2'),
+       url('./fonts/oswald-v57-latin-600.ttf') format('truetype');
+}
+/* oswald-700 - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 700;
+  src: url('./fonts/oswald-v57-latin-700.woff2') format('woff2'),
+       url('./fonts/oswald-v57-latin-700.ttf') format('truetype');
+}
